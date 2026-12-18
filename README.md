@@ -21,6 +21,8 @@
 
 > **WikiPDF-VQA** — Changes table entries in multi-page PDFs and tests models with and without the document to distinguish typo correction from recall of memorized facts.
 
+- [inkproof](https://github.com/nazeeh111/inkproof) - Local-first OCR transcription verification with pixel-level counterfactuals, replayable evidence, and a numeric-table document benchmark.
+
 ## 📖 Contents
 
 - [Overview](#overview)
