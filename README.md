@@ -1,25 +1,15 @@
+
 <a id="daily-papers-section"></a>
 
-## 🔭 Daily Papers (2026-12-16)
+## 🔭 Daily Papers (2026-12-21)
 
-### Visual Text Generation
-
-| Venue | Name | Primary affiliation | Title | GitHub | Date |
-|:-----:|:----:|:-------------------:|:------|:------:|:----:|
-| [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.24132) | `D2CM` | Central South University | Discrete-to-Continuous Latent Mapping for Autoregressive Text Rendering | - | Dec. 2026 |
-| <a href="https://arxiv.org/abs/2612.23069"><img src="./figs/AAAI-logo.png" width="80"></a> | `EvoCanvas` | University of Virginia | Render, Retrieve, Refine: Test-Time Evolution for Structured Visual Generation | - | Dec. 2026 |
-
-> **D2CM** — Maps features from a frozen visual tokenizer into a continuous latent space to recover fine text details without retraining the autoregressive model.
->
-> **EvoCanvas** — Retrieves past generation strategies and uses verifier feedback to refine graphs, charts and tables until they better match the requested structure.
-
-### Benchmarks and Evaluation
+### Document Parsing
 
 | Venue | Name | Primary affiliation | Title | GitHub | Date |
 |:-----:|:----:|:-------------------:|:------|:------:|:----:|
-| [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.24622) | `WikiPDF-VQA` | Amazon | Repair or Recall? Measuring Document Faithfulness with Counterfactual PDF Perturbations | [![GitHub Stars](https://img.shields.io/github/stars/kenanemirak/wikipdf-vqa?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/kenanemirak/wikipdf-vqa) | Dec. 2026 |
+| <a href="https://arxiv.org/abs/2612.30164"><img src="./figs/ECCV-logo.svg" width="80"></a> | `DARL` | SCUT | DARL: Efficient Document-to-Markup Generation via Look-Ahead Diffusion Trajectory Sampling | [![GitHub Stars](https://img.shields.io/github/stars/SCUT-DLVCLab/DARL?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/SCUT-DLVCLab/DARL) | Dec. 2026 |
 
-> **WikiPDF-VQA** — Changes table entries in multi-page PDFs and tests models with and without the document to distinguish typo correction from recall of memorized facts.
+> **DARL** — A hybrid decoder that keeps a verified autoregressive prefix for syntactic correctness while speculatively generating future markup tokens in parallel, speeding up document parsing without losing accuracy.
 
 ## 📖 Contents
 
@@ -70,6 +60,7 @@ Document parsing focuses on converting visually complex documents into structure
 
 |                                                                 Venue                                                                  |         Name          |          Primary affiliation          |                                                               Title                                                               |                                                                                                                                                             GitHub                                                                                                                                                             |   Date    |
 |:--------------------------------------------------------------------------------------------------------------------------------------:|:---------------------:|:-------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:---------:|
+| <a href="https://arxiv.org/abs/2612.30164"><img src="./figs/ECCV-logo.svg" width="80"></a> | `DARL` | SCUT | DARL: Efficient Document-to-Markup Generation via Look-Ahead Diffusion Trajectory Sampling | [![GitHub Stars](https://img.shields.io/github/stars/SCUT-DLVCLab/DARL?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/SCUT-DLVCLab/DARL) | Dec. 2026 |
 | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.19433) | `OpenOCRv2` | Fudan University | OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems | [![HuggingFace](https://img.shields.io/badge/HuggingFace-Link-yellow)](https://huggingface.co/Yesianrohn/OpenOCRv2) [![GitHub Stars](https://img.shields.io/github/stars/Topdu/OpenOCR?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/Topdu/OpenOCR) | Dec. 2026 |
 | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.12515) | `Stockmark-OCR` | Stockmark | Stockmark-OCR: Failure-Driven Render-as-Annotation Synthesis with Verifiable Preference and Policy Optimization for Complex Japanese Documents | [![HuggingFace](https://img.shields.io/badge/HuggingFace-Link-yellow)](https://huggingface.co/stockmark/Stockmark-OCR) | Dec. 2026 |
 | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.09881) | `SeeTheFlow` | Temple University | SeeTheFlow: Structure-Guided Flowchart Parsing | - | Dec. 2026 |
@@ -119,7 +110,6 @@ Document parsing focuses on converting visually complex documents into structure
 | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2607.18839) |     `HPD-Parsing`     |                 Baidu                 |                                        HPD-Parsing: Hierarchical Parallel Document Parsing                                        |           [![HuggingFace](https://img.shields.io/badge/HuggingFace-Link-yellow)](https://huggingface.co/PaddlePaddle/HPD-Parsing) [![GitHub Stars](https://img.shields.io/github/stars/PaddlePaddle/PaddleOCR?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/PaddlePaddle/PaddleOCR)            | Jul. 2026 |
 | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2607.13639) |      `OvisOCR2`       |                Alibaba                |                                                     OvisOCR2 Technical Report                                                     |                        [![HuggingFace](https://img.shields.io/badge/HuggingFace-Link-yellow)](https://huggingface.co/ATH-MaaS/OvisOCR2) [![GitHub Stars](https://img.shields.io/github/stars/ATH-MaaS/Ovis?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/ATH-MaaS/Ovis)                        | Jul. 2026 |
 | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2607.16203) |     `DocOCR-Eval`     |        University of Melbourne        |                       DocOCR-Eval: A Correction-Based Framework for OCR Tool Selection Without Ground Truth                       |                                                                                                                                                               -                                                                                                                                                                | Jul. 2026 |
-| [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2607.11562) |     `MonkeyOCRv2`     |             HUST&Kingsoft             |                                    MonkeyOCRv2: A Visual-Text Foundation Model for Document AI                                    | [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97-Hugging%20Face-yellow)](https://huggingface.co/collections/zenosai/monkeyocrv2) [![GitHub Stars](https://img.shields.io/github/stars/Yuliang-Liu/MonkeyOCRv2?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/Yuliang-Liu/MonkeyOCRv2) | Jul. 2026 |
 > 📄 See full list at [Document-Parsing.md](./full-lists/Document-Parsing.md)
 
 ## 📄 Document Understanding
