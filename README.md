@@ -4,6 +4,7 @@
 ## 🔭 Daily Papers (2026-12-21)
 
 ### Document Parsing
+- [Image to Excel](https://imagetoexcel.io/) - Layout-aware AI OCR web tool that converts images, receipts, invoices, and scanned PDFs into structured Excel (`.xlsx`) and CSV tables.
 
 | Venue | Name | Primary affiliation | Title | GitHub | Date |
 |:-----:|:----:|:-------------------:|:------|:------:|:----:|
