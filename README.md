@@ -1,24 +1,17 @@
 
 
+
 <a id="daily-papers-section"></a>
 
-## 🔭 Daily Papers (2026-12-29)
+## 🔭 Daily Papers (2026-12-31)
 
-### Visual Text Generation
-
-| Venue | Name | Primary affiliation | Title | GitHub | Date |
-|:-----:|:----:|:-------------------:|:------|:------:|:----:|
-| [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.43775) | `DesignX` | CUHK | DesignX: Coding and Generation for Recommendation-Based Visual Design | [![HuggingFace](https://img.shields.io/badge/HuggingFace-Link-yellow)](https://huggingface.co/datasets/AIXIO/DesignX) [![GitHub Stars](https://img.shields.io/github/stars/Aixio-AI/DesignX?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/Aixio-AI/DesignX) | Dec. 2026 |
-
-> **DesignX** — A recommendation-based visual design agent that assembles designs from a large template library and decomposes a raster design into editable raster layers, vector graphics and text with predicted typography attributes, backed by a visual design benchmark.
-
-### Benchmarks and Evaluation
+### Document Parsing
 
 | Venue | Name | Primary affiliation | Title | GitHub | Date |
 |:-----:|:----:|:-------------------:|:------|:------:|:----:|
-| <a href="https://arxiv.org/abs/2612.45237"><img src="./figs/ICLR-logo.png" width="80"></a> | `SolidGeoGen` | CASIA | SolidGeoGen: Advancing Multimodal Solid-Geometry and Spatial Reasoning through Verifiable Symbolic Generation | - | Dec. 2026 |
+| [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.47992) | `FinixDoc 2.0` | Ant Group | FinixDoc 2.0: Reliable Parsing and Evidence-Grounded Understanding of Financial Documents | [![HuggingFace](https://img.shields.io/badge/HuggingFace-Link-yellow)](https://huggingface.co/datasets/inclusionAI/FinixDocBench) | Dec. 2026 |
 
-> **SolidGeoGen** — A theorem-driven symbolic framework that generates solid-geometry problems with aligned diagrams, formal representations and verifiable reasoning traces, yielding the S²Bench benchmark and S²Train corpus for multimodal spatial reasoning.
+> **FinixDoc 2.0** — A financial document parsing model paired with an agentic understanding framework that links every cited passage and computed value back to its source location for auditable, evidence-grounded answers.
 
 ## 📖 Contents
 
@@ -69,6 +62,7 @@ Document parsing focuses on converting visually complex documents into structure
 
 |                                                                 Venue                                                                  |         Name          |          Primary affiliation          |                                                               Title                                                               |                                                                                                                                                             GitHub                                                                                                                                                             |   Date    |
 |:--------------------------------------------------------------------------------------------------------------------------------------:|:---------------------:|:-------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:---------:|
+| [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.47992) | `FinixDoc 2.0` | Ant Group | FinixDoc 2.0: Reliable Parsing and Evidence-Grounded Understanding of Financial Documents | [![HuggingFace](https://img.shields.io/badge/HuggingFace-Link-yellow)](https://huggingface.co/datasets/inclusionAI/FinixDocBench) | Dec. 2026 |
 | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.39360) | `Inthanon OCR` | Mahasamut Lab | Inthanon OCR: Thai Document and Handwriting Recognition with a 0.85B-Parameter Model | [![HuggingFace](https://img.shields.io/badge/HuggingFace-Link-yellow)](https://huggingface.co/Mahasamut-Lab/inthanon-ocr-th) | Dec. 2026 |
 | <a href="https://arxiv.org/abs/2612.34107"><img src="./figs/ICLR-logo.png" width="80"></a> | `AgenticDoc` | Meituan | Perceiving Before Cognizing: Agentic Visual Enhancement for Robust Document Parsing | - | Dec. 2026 |
 | <a href="https://arxiv.org/abs/2612.33950"><img src="./figs/AAAI-logo.png" width="80"></a> | `BlackHoleMerge` | Baidu | BlackHoleMerge: Content-Adaptive Visual Token Compression from Within Document Parsing VLMs | - | Dec. 2026 |
@@ -118,7 +112,6 @@ Document parsing focuses on converting visually complex documents into structure
 | <a href="https://arxiv.org/abs/2608.00096"><img src="./figs/ACM-MM-logo.jpg" width="80"></a> | `Logographic Pretraining` | QMUL | Logographic Character Visual Pretraining via Semantic-based Contrastive Learning | - | Aug. 2026 |
 | <a href="https://arxiv.org/abs/2608.02109"><img src="./figs/ACM-MM-logo.jpg" width="80"></a> | `SPIRAL` | SEU | Same Semantics, Different Paths: Self-Improving Alignment for Vision-Text Compression | [![GitHub Stars](https://img.shields.io/github/stars/Tianyu-Liang-seu/SPIRAL?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/Tianyu-Liang-seu/SPIRAL) | Aug. 2026 |
 | <a href="https://arxiv.org/abs/2608.00536"><img src="./figs/ACM-MM-logo.jpg" width="80"></a> | `DocPO` | Tencent | DocPO: Advancing Document Policy Optimization via Tailored Step-Aware Rewards | - | Aug. 2026 |
-| [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2608.00548) | `DrawAI` | BUPT | DrawAI: Agentic Benchmark and Workflow for Making Raster Images Editable | [![HuggingFace](https://img.shields.io/badge/HuggingFace-Link-yellow)](https://huggingface.co/datasets/caopu/DrawAI-Bench) [![GitHub Stars](https://img.shields.io/github/stars/Renaissance-Mind/DrawAI?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/Renaissance-Mind/DrawAI) | Aug. 2026 |
 > 📄 See full list at [Document-Parsing.md](./full-lists/Document-Parsing.md)
 
 ## 📄 Document Understanding
